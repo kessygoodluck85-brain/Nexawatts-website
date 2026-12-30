@@ -1,102 +1,948 @@
-
-/* ==========================================
+/* =================================
    NEXAWATTS TECH COMPANY
-   CSS FOUNDATION — VERSION 1
-   ========================================== */
+   MAIN WEBSITE STYLES
+================================= */
 
-/* 1. BODY: element selector and inheritance */
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
 body {
-    background-color: #f4f7fb;
-    color: #1e293b;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #020817;
+    color: #e6f1ff;
+    line-height: 1.7;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
 
-/* 2. HEADER */
+/* HEADER */
 header {
-    background-color: #0f172a;
-    color: white;
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 6%;
+    background: rgba(2, 8, 23, 0.95);
+    border-bottom: 1px solid rgba(0, 229, 255, 0.25);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(15px);
 }
 
-/* 3. COMPANY NAME: class selector */
+/* COMPANY NAME */
 .company-name {
-    color: #38bdf8;
+    color: #00e5ff;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
 }
 
-/* 4. MAIN NAVIGATION */
+/* NAVIGATION */
 nav {
-    background-color: #1e293b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 nav a {
-    color: white;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #00e5ff;
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+/* MAIN CONTENT */
+#main-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 40px 6%;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+    width: 100%;
+    padding: 65px 35px;
+    margin-bottom: 35px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(10, 25, 47, 0.95),
+        rgba(4, 15, 32, 0.95)
+    );
+
+    border: 1px solid rgba(0, 229, 255, 0.15);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s ease;
+}
+
+.content-section:hover {
+    border-color: rgba(0, 229, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+/* HEADINGS */
+.content-section h2 {
+    color: #00e5ff;
+    font-size: 30px;
+    margin-bottom: 18px;
+    font-weight: 800;
+}
+
+.content-section h3 {
+    color: #64ffda;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.content-section p {
+    color: #b7c7dc;
+    font-size: 16px;
+    max-width: 850px;
+    margin-bottom: 22px;
+}
+
+/* BUTTONS */
+button {
+    background: linear-gradient(135deg, #0077ff, #00d9ff);
+    color: #020817;
+
+    border: none;
+    padding: 14px 25px;
+    margin: 10px 10px 0 0;
+
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+/* SERVICE CARDS */
+.service-card {
+    display: inline-block;
+    vertical-align: top;
+
+    width: 31%;
+    min-height: 190px;
+
+    padding: 25px;
+    margin: 1%;
+
+    background: rgba(8, 25, 48, 0.9);
+
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    border-radius: 14px;
+
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.15);
+}
+
+.service-card h3 {
+    color: #00e5ff;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #b7c7dc;
+    font-size: 14px;
+}
+
+/* ASIDE */
+aside {
+    padding: 40px;
+    margin-bottom: 40px;
+
+    background: #07172d;
+    border-left: 4px solid #00e5ff;
+    border-radius: 12px;
+}
+
+aside h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+aside ul {
+    padding-left: 25px;
+}
+
+aside li {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    width: 100%;
+    padding: 30px 15px;
+    text-align: center;
+
+    background: #010611;
+    border-top: 1px solid rgba(0, 229, 255, 0.25);
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* TABLETS */
+@media (max-width: 992px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .service-card {
+        width: 47%;
+    }
+
+}
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    .company-name {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #main-content {
+        padding: 20px 12px;
+    }
+
+    .content-section {
+        padding: 35px 20px;
+    }
+
+    .content-section h2 {
+        font-size: 23px;
+    }
+
+    .content-section h3 {
+        font-size: 17px;
+    }
+
+    .content-section p {
+        font-size: 14px;
+    }
+
+    .service-card {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    aside {
+        padding: 25px;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+}
+/* =================================
+   NEXAWATTS CONTACT PAGE
+================================= */
+
+main section {
+    background: linear-gradient(
+        135deg,
+        #0a192f,
+        #071326
+    );
+
+    padding: 40px;
+    margin: 30px auto;
+    width: 88%;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+main section h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+main section p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+/* CONTACT INFORMATION */
+
+main article {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    padding: 20px;
+    margin: 1%;
+    background: #10233d;
+    border-radius: 12px;
+    border: 1px solid #164e63;
+}
+
+main article h3 {
+    color: #64ffda;
+    margin-bottom: 10px;
+}
+
+main article a {
+    color: #00e5ff;
     text-decoration: none;
 }
 
-/* 5. MAIN CONTENT: ID selector */
-#main-content {
-    background-color: #f4f7fb;
-    color: #1e293b;
-}
+/* CONTACT FORM */
 
-/* 6. CONTENT SECTIONS: class selector */
-.content-section {
-    background-color: white;
-    color: #1e293b;
-}
-
-/* 7. HEADINGS */
-h2 {
-    color: #0369a1;
-}
-
-/* 8. SERVICE CARDS: reusable class */
-.service-card {
-    background-color: #eaf4ff;
-    color: #1e293b;
-}
-
-/* 9. ASIDE */
-aside {
-    background-color: #e2e8f0;
-    color: #334155;
-}
-
-/* 10. TABLES */
-table {
-    background-color: white;
-    color: #1e293b;
-}
-
-th {
-    background-color: #0f172a;
-    color: white;
-}
-
-/* 11. FORMS */
 form {
-    background-color: white;
-    color: #1e293b;
+    max-width: 750px;
+    margin-top: 25px;
 }
 
-label {
-    color: #0f172a;
+form label {
+    display: block;
+    color: #64ffda;
+    font-weight: 600;
+    margin-bottom: 7px;
 }
 
-input,
-select,
-textarea {
-    background-color: #f8fafc;
-    color: #1e293b;
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #020817;
+    color: #ffffff;
+    border: 1px solid #164e63;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
 }
 
-/* 12. BUTTONS */
-button {
-    background-color: #0284c7;
-    color: white;
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px rgba(0,229,255,0.2);
 }
 
-/* 13. FOOTER */
-footer {
-    background-color: #0f172a;
-    color: white;
+form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+form button {
+    width: auto;
+    min-width: 180px;
+}
+
+/* HELP SECTION */
+
+main aside {
+    width: 88%;
+    margin: 30px auto;
+    background: #07172d;
+    padding: 35px;
+    border-left: 4px solid #00e5ff;
+    border-radius: 12px;
+}
+
+main aside h2 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+main aside li {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    main section {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    main article {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    main aside {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+}
+/* =================================
+   NEXAWATTS CONTACT PAGE
+================================= */
+
+main section {
+    background: linear-gradient(
+        135deg,
+        #0a192f,
+        #071326
+    );
+
+    padding: 40px;
+    margin: 30px auto;
+    width: 88%;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+main section h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+main section p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+/* CONTACT INFORMATION */
+
+main article {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    padding: 20px;
+    margin: 1%;
+    background: #10233d;
+    border-radius: 12px;
+    border: 1px solid #164e63;
+}
+
+main article h3 {
+    color: #64ffda;
+    margin-bottom: 10px;
+}
+
+main article a {
+    color: #00e5ff;
+    text-decoration: none;
+}
+
+/* CONTACT FORM */
+
+form {
+    max-width: 750px;
+    margin-top: 25px;
+}
+
+form label {
+    display: block;
+    color: #64ffda;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #020817;
+    color: #ffffff;
+    border: 1px solid #164e63;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px rgba(0,229,255,0.2);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+form button {
+    width: auto;
+    min-width: 180px;
+}
+
+/* HELP SECTION */
+
+main aside {
+    width: 88%;
+    margin: 30px auto;
+    background: #07172d;
+    padding: 35px;
+    border-left: 4px solid #00e5ff;
+    border-radius: 12px;
+}
+
+main aside h2 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+main aside li {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    main section {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    main article {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    main aside {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+}/* =====================================
+   NEXAWATTS GET STARTED PAGE
+===================================== */
+
+/* MAIN SECTIONS */
+
+main section {
+    width: 88%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 45px;
+
+    background: linear-gradient(
+        135deg,
+        #0a192f,
+        #071326
+    );
+
+    border: 1px solid rgba(0,229,255,0.2);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+main section h2 {
+    color: #00e5ff;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+main section p {
+    color: #bdcde0;
+    line-height: 1.9;
+}
+
+/* PROJECT FORM */
+
+form {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    color: #64ffda;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 15px;
+
+    background: #020817;
+    color: #ffffff;
+
+    border: 1px solid #164e63;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* INPUT FOCUS */
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00e5ff;
+
+    box-shadow:
+        0 0 12px rgba(0,229,255,0.2);
+}
+
+/* TEXTAREA */
+
+form textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+/* SELECT OPTIONS */
+
+form select option {
+    background: #071326;
+    color: #ffffff;
+}
+
+/* SUBMIT BUTTON */
+
+form button {
+    width: 100%;
+    padding: 17px;
+
+    background: linear-gradient(
+        135deg,
+        #0077ff,
+        #00e5ff
+    );
+
+    color: #020817;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,0.4);
+}
+
+/* NEXT STEPS */
+
+main aside {
+    width: 88%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 40px;
+
+    background: #07172d;
+
+    border-left: 4px solid #00e5ff;
+    border-radius: 12px;
+}
+
+main aside h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+main aside ol {
+    padding-left: 25px;
+}
+
+main aside li {
+    color: #cbd5e1;
+    margin-bottom: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+
+    main section,
+    main aside {
+        width: 92%;
+        padding: 35px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    main section,
+    main aside {
+        width: 94%;
+        padding: 24px 18px;
+    }
+
+    main section h2 {
+        font-size: 22px;
+    }
+
+    form input,
+    form select,
+    form textarea {
+        font-size: 14px;
+    }
+
+    form button {
+        font-size: 13px;
+    }
+
+}
+/* =====================================
+   NEXAWATTS SERVICES PAGE
+===================================== */
+
+/* SERVICES SECTIONS */
+
+main section {
+    width: 88%;
+    margin: 35px auto;
+    padding: 45px;
+
+    background: linear-gradient(
+        135deg,
+        #0a192f,
+        #071326
+    );
+
+    border: 1px solid rgba(0, 229, 255, 0.18);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* SECTION HEADINGS */
+
+main section h2 {
+    color: #00e5ff;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+main section h3 {
+    color: #64ffda;
+    margin-bottom: 15px;
+}
+
+main section p {
+    color: #bdcde0;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* SERVICE CARDS */
+
+main section article {
+    display: inline-block;
+    vertical-align: top;
+
+    width: 31%;
+    min-height: 330px;
+
+    padding: 25px;
+    margin: 1%;
+
+    background: linear-gradient(
+        145deg,
+        #10233d,
+        #061426
+    );
+
+    border: 1px solid rgba(0,229,255,0.2);
+    border-radius: 15px;
+
+    transition: all 0.4s ease;
+}
+
+/* CARD HOVER */
+
+main section article:hover {
+    transform: translateY(-10px);
+
+    border-color: #00e5ff;
+
+    box-shadow:
+        0 10px 30px rgba(0,229,255,0.15),
+        0 0 15px rgba(0,229,255,0.1);
+}
+
+/* CARD TITLES */
+
+main section article h3 {
+    color: #00e5ff;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+/* CARD PARAGRAPHS */
+
+main section article p {
+    font-size: 14px;
+    color: #bdcde0;
+}
+
+/* SERVICE LISTS */
+
+main section article ul {
+    padding-left: 20px;
+}
+
+main section article li {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+/* GENERAL LISTS */
+
+main section > ul {
+    padding-left: 25px;
+}
+
+main section > ul li {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+/* STRONG TEXT */
+
+main section strong {
+    color: #64ffda;
+}
+
+/* CTA BUTTON */
+
+main section button {
+    background: linear-gradient(
+        135deg,
+        #0077ff,
+        #00e5ff
+    );
+
+    color: #020817;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+main section button:hover {
+    box-shadow: 0 0 25px rgba(0,229,255,0.5);
+    transform: translateY(-4px);
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 992px) {
+
+    main section article {
+        width: 47%;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    main section {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    main section h2 {
+        font-size: 23px;
+    }
+
+    main section article {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+        min-height: auto;
+    }
+
 }
